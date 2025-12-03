@@ -1,0 +1,5 @@
+US_Accidents_sample.csv
+*.csv
+modelo_accidentes.pkl
+scaler.pkl
+__pycache__/

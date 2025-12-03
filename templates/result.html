@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Resultado</title>
+  </head>
+  <body>
+    <h1>Resultado de la Predicción</h1>
+
+    {% if error %}
+      <p style="color:red;">{{ error }}</p>
+    {% else %}
+      <p>Riesgo estimado: <strong>{{ riesgo }}</strong></p>
+      <p>Probabilidad: <strong>{{ prob }}%</strong></p>
+    {% endif %}
+
+    <a href="/">Volver</a>
+  </body>
+</html>

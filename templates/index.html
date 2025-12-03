@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Predicción de Riesgo de Accidentes</title>
+  </head>
+  <body>
+    <h1>Predicción de Riesgo</h1>
+
+    <form action="/predict" method="post">
+      <label>Temperature (°F):</label>
+      <input type="number" name="temperature" step="0.1" value="60"><br>
+
+      <label>Humidity (%):</label>
+      <input type="number" name="humidity" step="1" value="50"><br>
+
+      <label>Visibility (mi):</label>
+      <input type="number" name="visibility" step="0.1" value="10"><br>
+
+      <label>Wind Speed (mph):</label>
+      <input type="number" name="wind_speed" step="0.1" value="5"><br>
+
+      <label>Sunrise/Sunset:</label>
+      <select name="sunrise_sunset">
+        <option>Day</option>
+        <option>Night</option>
+      </select><br>
+
+      <button type="submit">Predecir</button>
+    </form>
+
+    <hr>
+
+    <h2>Predicción por lote (CSV)</h2>
+
+    <form action="/upload" method="post" enctype="multipart/form-data">
+      <label>Subir archivo CSV:</label><br>
+      <input type="file" name="file" accept=".csv"><br><br>
+
+      <button type="submit">Cargar CSV y predecir</button>
+    </form>
+
+  </body>
+</html>
